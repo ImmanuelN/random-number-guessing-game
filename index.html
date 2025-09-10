@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="page">
+        <header class="header">
+            <h1 class="title">Number Guessing Game</h1>
+            <p class="subtitle">Guess a number between 1 and 6. You have 3 attempts.</p>
+        </header>
+
+        <section class="card" id="gameCard" aria-live="polite">
+            <div class="diceRow" id="diceRow" aria-hidden="true">
+                <!-- dice images will show here -->
+                <img src="assets/dice-one-svgrepo-com.svg" alt="dice" class="dice" />
+                <img src="assets/dice-two-svgrepo-com.svg" alt="dice" class="dice" />
+                <img src="assets/dice-three-svgrepo-com.svg" alt="dice" class="dice" />
+            </div>
+
+            <div class="controls">
+                <div class="status">
+                    <p id="feedback">Press Start to begin.</p>
+                    <p class="muted" id="attempts">Attempts left: 3</p>
+                    <p class="muted" id="bestScore">Best: —  attempts</p>
+                </div>
+
+                <div class="buttons">
+                    <button id="startBtn" class="btn primary">Start</button>
+                    <button id="restartBtn" class="btn" hidden>Restart</button>
+                </div>
+            </div>
+
+            <div id="choices" class="choices" hidden>
+                <!-- number choice buttons injected by JS -->
+            </div>
+        </section>
+
+    <!-- confetti layer for celebrations -->
+    <div id="confetti" aria-hidden="true" class="confetti"></div>
+
+        <footer class="footer">
+            <small>Built for modern browsers • Responsive layout</small>
+        </footer>
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
